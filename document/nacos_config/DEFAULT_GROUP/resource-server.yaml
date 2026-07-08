@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    druid:
+      url: jdbc:mysql://127.0.0.1:3306/resource?serverTimezone=Asia/Shanghai
+      username: root
+      password: 123456
+      driver-class-name: com.mysql.cj.jdbc.Driver
+  mail:
+    host: smtp.qq.com
+    username: 2707826529@qq.com
+    password: wrmlhzlbhileddij
+    port: 465
+
+minio:
+  url: http://192.168.10.100:9000
+  username: root
+  password: 12345678
+
+resource:
+  path:
+    avatar-bucket: avatar
+    image-bucket: image
+    image-url-base: http://192.168.10.100:9000/
+
+qiniu:
+  access-key: xxxx
+  secret-key: xxxx
+  prefix-url: xxxx
