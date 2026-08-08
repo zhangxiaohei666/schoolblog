@@ -1,6 +1,6 @@
 package cn.sticki.gateway.config;
 
-import cn.sticki.gateway.handler.GlobalExceptionHandler;
+import cn.sticki.gateway.config.handler.GlobalExceptionHandler;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 

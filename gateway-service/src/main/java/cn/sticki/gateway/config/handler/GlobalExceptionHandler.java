@@ -1,4 +1,4 @@
-package cn.sticki.gateway.handler;
+package cn.sticki.gateway.config.handler;
 
 import cn.sticki.common.result.RestResult;
 import cn.sticki.gateway.service.VisitRecordService;

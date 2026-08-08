@@ -3,6 +3,6 @@
  * @version 1.0
  */
 @NonNullApi
-package cn.sticki.gateway.handler;
+package cn.sticki.gateway.config.handler;
 
 import org.springframework.lang.NonNullApi;

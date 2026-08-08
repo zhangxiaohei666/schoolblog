@@ -1,31 +1,23 @@
-# 校园博客 [scblogs]
+> 📌 本项目基于 [stick-i/scblogs](https://github.com/stick-i/scblogs) 二次开发，用于个人学习和功能拓展。原项目版权归原作者所有。
 
-<p align=center>
-  <a href="http://www.scblogs.cn">
-    <img src="./document/image/scblogs-logo.png" alt="校园博客">
-  </a>
-</p>
+# MicroBlog System
 
-<p  align=center>
-   基于微服务架构的前后端分离的博客系统
-</p>
 <p align="center">
-<a target="_blank" href="https://github.com/stick-i/scblogs">
-  <img src="https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey" alt="知识共享许可协议"/>
-  <img src="https://img.shields.io/github/stars/stick-i/scblogs" alt=""/>
-  <img src="https://img.shields.io/github/forks/stick-i/scblogs" alt=""/>
-<br>
-  <img src="https://img.shields.io/badge/JDK17-blue" alt=""/>
+  基于微服务架构的前后端分离微博客系统
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JDK-17-blue" alt=""/>
   <img src="https://img.shields.io/badge/SpringBoot-3.2.1-green" alt=""/>
   <img src="https://img.shields.io/badge/SpringCloud-2023.0.0-green" alt=""/>
   <img src="https://img.shields.io/badge/SpringCloudAlibaba-2022.0.0.0-green" alt=""/><br>
   <img src="https://img.shields.io/badge/Vue-2.6.14-green" alt=""/>
   <img src="https://img.shields.io/badge/ElementUI-2.15.6-green" alt=""/>
-</a></p>
+</p>
 
 ## 系统架构图
 
-> GitHub点此 [链接](https://raw.githubusercontent.com/stick-i/scblogs/main/document/image/scblogs-framework.png) 查看大图，Gitee直接点图片就可以放大
+> 点击图片可查看大图
 
 ![image](./document/image/scblogs-framework.png)
 
@@ -102,7 +94,7 @@
 
 SQL、Nacos配置等文件以及说明在 [document](./document) 目录下，Nacos里的相关配置也需要修改为自己实际的。
 
-由于本项目没有完善的教程文档，故仅适合有一定项目基础的同学，同时也欢迎大家来补充教程。
+项目文档正在持续完善中，如有问题欢迎交流。
 
 ### 启动前端
 
@@ -120,6 +112,5 @@ npm install --registry=https://registry.npmmirror.com
 # 本地开发 启动项目
 npm run serve
 ```
-打开浏览器输入
-http://localhost:8080/
+
 
